@@ -1,6 +1,6 @@
 # [tzdata](https://www.iana.org/time-zones)
 Time Zone files for Linux  
-Version: 2026e
+Version: 2026f
 # Example
 ```bash
 $ date
